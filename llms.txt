@@ -23,16 +23,16 @@ Each market weekday, one QQQ options contract expiring that same day (0DTE, zero
 - Shadow track (v1.2): each day is also graded under an exit rule defined on QQQ. The opening range is QQQ's high and low from 06:30 to 06:45 PT. For a call the stop is the opening-range low; for a put, the opening-range high. The stop arms at 06:45 PT. The shadow exit is the first of a target touch, a trade through the stop, or expiry. The shadow track is reported separately and never alters the main record.
 - Rules are frozen between scheduled reviews. The next review is Thursday, 17 December 2026; it may propose amendments and applies none by itself.
 
-## Record (as of Tuesday, 15 December 2026)
+## Record (as of Wednesday, 16 December 2026)
 
-- Period: Thursday, 22 October 2026 to Tuesday, 15 December 2026
-- Days graded: 38
+- Period: Thursday, 22 October 2026 to Wednesday, 16 December 2026
+- Days graded: 39
 - Wins: 15
-- Losses: 23
-- Win rate: 39.5 percent
-- Average max return: +136.3 percent
-- Average expiry return: +24.1 percent
-- Shadow track: 7 target-touch exits, 26 stop-outs, 2 expiry exits, 8 shadow wins, average shadow return -21.9 percent
+- Losses: 24
+- Win rate: 38.5 percent
+- Average max return: +137.0 percent
+- Average expiry return: +21.0 percent
+- Shadow track: 7 target-touch exits, 27 stop-outs, 2 expiry exits, 8 shadow wins, average shadow return -22.4 percent
 - These figures are dated. The sample grows every market weekday; the ledger itself always carries the current figures.
 
 ## Canonical URLs
