@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "canonical_urls": {
     "archive": "https://0dtepick.com/archive.html",
     "faq": "https://0dtepick.com/faq.html",
@@ -16,17 +16,17 @@
   "orders_placed": false,
   "paper_only": true,
   "period": {
-    "end": "2026-12-30",
+    "end": "2026-12-31",
     "start": "2026-10-22"
   },
   "positions_held": false,
   "record": {
-    "average_expiry_return_percent": 33.1,
-    "average_max_return_percent": 157.4,
-    "days_graded": 48,
+    "average_expiry_return_percent": 35.2,
+    "average_max_return_percent": 167.5,
+    "days_graded": 49,
     "losses": 31,
-    "win_rate_percent": 35.4,
-    "wins": 17
+    "win_rate_percent": 36.7,
+    "wins": 18
   },
   "rules": {
     "document": "MODEL-RULES",
@@ -43,14 +43,14 @@
   },
   "shadow_track": {
     "alters_main_record": false,
-    "average_shadow_return_percent": 1.2,
+    "average_shadow_return_percent": 9.1,
     "basis": "Exit rule defined on QQQ: opening range 06:30 to 06:45 PT; stop is the opening-range low for a call and the opening-range high for a put; stop arms at 06:45 PT; exit is the first of target touch, post-arming stop breach, or expiry.",
-    "days": 48,
+    "days": 49,
     "expiry_exits": 5,
     "rule": "v1.2",
-    "shadow_wins": 11,
+    "shadow_wins": 12,
     "stop_outs": 31,
-    "target_touch_exits": 9
+    "target_touch_exits": 10
   },
   "site": "https://0dtepick.com/",
   "started": "2026-10-22"
